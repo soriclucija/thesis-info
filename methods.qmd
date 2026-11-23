@@ -33,5 +33,5 @@ However, not all steps that were carried out help this cause. For example:
 The crossed out sentence does not add anything to the description and is unnecessary. Therefore, although this action was carried out, there is no reason to describe it.
 
 ### Report any deviation from standard practice {.unnumbered}
- 
+
 Some measures are standardized, such as certain perceptual tasks, popular surveys, etc. However, sometimes for the sake of the study it is necessary to adapt these measures. It is important to note how a measure was adapted, and potentially why. If you cite the original creator of a task without describing an adaptation, it is assumed that you are using the exact same measure they used.

@@ -14,7 +14,7 @@ book:
         - proposal.qmd
         - introduction.qmd
         - methods.qmd
-        #- results.qmd
+        - results.qmd
         #- discussion.qmd
         #- abstract.qmd
     - materials.qmd
@@ -27,7 +27,7 @@ book:
     - guidelines.qmd
     - contact.qmd
     - faq.qmd
-  page-footer: "by Lucija Sorić &copy; Tilburg University<br>last updated 26/11/09"
+  page-footer: "by Lucija Sorić &copy; Tilburg University<br>last updated 26/11/23"
 
 bibliography: references.bib
 csl: apa.csl

@@ -1,1 +1,280 @@
 # Results
+
+If your lecturer assigns you five papers to read, all with complicated content and over a dozen pages, would you *really* read all the sections of each paper? If not - which section would you skip first?
+
+It is very likely that the unfortunate sacrifice would be the poor **results** section. The results sections in papers can sometimes be quite boring, often even confusing - and the main ideas will be repeated in the discussion anyway [@Salovey_2000]. Even seasoned academics often struggle with reading these sections. But -
+
+> "it does not have to be this way" [@Salovey_2000].
+
+Results section, despite common misconceptions, is **still part of the story -** and can benefit from similar storytelling skills required in other sections.
+
+Below, I will summarize some important aspects of a results section, and introduce some DOs and DON'Ts.
+
+## Organization: Cut to the chase {.unnumbered}
+
+Try to incorporate the most important parts **as soon as possible.** In a research paper, this would be the outcome of a hypothesis test.
+
+For that reason, it is important to limit descriptive findings and assumption tests. For example, assumptions test usually work better in a methods section. Additionally, descriptives are a sign of proper conduct, but not necessarily informative for your research findings.
+
+::::: {.card .card-gold}
+::: card-header
+Reporting Descriptive and Correlational Analyses
+:::
+
+::: card-body
+Reporting them in **tables** is usually the cleanest way. These analyses do not directly answer your research question, and as such are necessary for completeness and peer evaluations. There should not be a lot of focus on them.
+:::
+:::::
+
+## Order: Be consistent {.unnumbered}
+
+Results sections are easier to understand if they are consistent with our previous knowledge. Meaning, if you introduce hypotheses and ideas in a specific order, try to **keep this order** in the results section.
+
+::::: {.card .card-gold}
+::: card-header
+Consistent Order of Presentation
+:::
+
+::: card-body
+If you are researching, for example, the influence of political beliefs on trust in science, you can:
+
+- report findings **consistently** (e.g., by always mentioning the influence of right-wing belief before the influence of left-wing belief)
+
+- make sure it is consistent both within the results section and between other sections (i.e., keep the order of variables throughout your work)
+
+If you also want to see if another variable changes this relationship, you can:
+
+- make sure the new variable is also **introduced after** the first two variables
+
+- make sure that the measure of the new variable (e.g., the questionnaire that measures it) is **described in the methods** section **after** the first two variables
+
+- report the results of the analysis **AFTER** the results of the simpler analysis (i.e., the one with less variables)
+:::
+:::::
+
+## Justification: Justify your choices {.unnumbered}
+
+Although some statistical choices seem rather straightforward, readers don't always have the same background knowledge. It is usually helpful to justify your choices in the results section.
+
+See this example [@Salovey_2000]:
+
+> Because sunscreen use was measured as a dichotomous, categorical variable and we wanted to determine the odds of coupon redemption among participants who read the first brochure as compared to those who read the second brochure, we analyzed the data using logistic regression.
+
+Explanation of statistical choices guides **understanding** of your results - and it makes it more interesting to read!
+
+:::: {.card .card-gold}
+::: card-body
+- include descriptions of the approach early in the section
+- cite all nonstandard procedures, and software used for them
+- justify the selection of procedures
+:::
+::::
+
+## Visualization: Use tables and figures {.unnumbered}
+
+It can be quite difficult to understand a results section filled with numbers, statistics, p-values, etc. The main result can often be lost in the sea of numbers, abbreviations...
+
+Best way to "combat" this is to cluster numerical results in a table or a figure. Doing this not only **cleans the text**, but also **simplifies understanding**.
+
+### Tables {.unnumbered}
+
+Tables are particularly useful to report descriptive statistics, especially if you use many questionnaires or averages. They might not be so useful in situations where dispersion of data, or structure is more relevant, but they are very useful in studies that use self-report questionnaire data.
+
+::: apa-table
+**Table 1**
+
+*Example Table*
+
+| Measure         | *M*  | *SD* |
+|:----------------|:----:|:----:|
+| Questionnaire 1 | 3.12 | 1.05 |
+| Questionnaire 2 | 4.21 | 0.84 |
+
+*Note.* *N* = 250. Hypothetical data for illustration.
+:::
+
+### Figures {.unnumbered}
+
+Below you can see examples of graphical figures that can guide reporting of results. Visuals are usually more informative than mere text.
+
+```{r}
+#| label: setup-figures
+#| include: false
+library(ggplot2)
+library(systemfonts)
+
+# Use the site's own font in the plots
+register_font(
+  name  = "Scala Sans",
+  plain = file.path(Sys.getenv("QUARTO_PROJECT_DIR", "."), "fonts/ScalaSans-Regular.otf")
+)
+knitr::opts_chunk$set(dev = "ragg_png", dev.args = list(background = "transparent"))
+
+uvt_cols <- list(
+  light = list(navy = "#002f59", gold = "#ae6e00", bg = "white",   text = "#002f59", grid = "#e6e9ee", pts = "#b8c2cf"),
+  dark  = list(navy = "#8fb4f9", gold = "#d9a536", bg = "#001b33", text = "#ffffff", grid = "#123a5c", pts = "#3b5878")
+)
+
+theme_uvt <- function(mode = "light", base_size = 13) {
+  c <- uvt_cols[[mode]]
+  theme_minimal(base_size = base_size, base_family = "Scala Sans") +
+    theme(
+      plot.background   = element_rect(fill = "transparent", colour = NA),
+      panel.background  = element_rect(fill = "transparent", colour = NA),
+      legend.background = element_rect(fill = "transparent", colour = NA),
+      panel.grid        = element_blank(),
+      axis.line        = element_line(colour = c$text),
+      text             = element_text(colour = c$text),
+      axis.text        = element_text(colour = c$text),
+      legend.position  = "top"
+    )
+}
+
+# Simulated study: participants read either a scientific-consensus message
+# or a neutral control text, then rate their trust in science.
+# Political orientation and science literacy are measured beforehand.
+set.seed(2026)
+n <- 200
+dat <- data.frame(
+  condition = factor(rep(c("Control", "Consensus message"), each = n / 2), levels = c("Control", "Consensus message")),
+  political = pmin(pmax(round(rnorm(n, 4, 1.4)), 1), 7),  # 1 = left, 7 = right
+  literacy  = pmin(pmax(round(rnorm(n, 6, 2)), 0), 10)    # 0-10 quiz score
+)
+pc <- dat$political - 4
+lc <- dat$literacy - 6
+dat$trust <- 4.8 +
+  0.45 * (dat$condition == "Consensus message") -
+  0.30 * pc + 0.10 * lc - 0.10 * pc * lc +
+  rnorm(n, 0, 0.8)
+dat$trust <- pmin(pmax(dat$trust, 1), 7)
+
+# 1. Experimental effect: did the message change trust?
+plot_groups <- function(mode) {
+  c <- uvt_cols[[mode]]
+  ggplot(dat, aes(condition, trust)) +
+    geom_jitter(width = 0.12, height = 0, alpha = 0.5, colour = c$navy, size = 2) +
+    geom_boxplot(width = 0.35, fill = NA, colour = c$gold, linewidth = 0.8, outlier.shape = NA) +
+    labs(x = "Condition", y = "Trust in science") +
+    theme_uvt(mode)
+}
+
+# 2. Association: political orientation and trust
+plot_scatter <- function(mode) {
+  c <- uvt_cols[[mode]]
+  ggplot(dat, aes(political, trust)) +
+    geom_jitter(width = 0.15, height = 0, alpha = 0.5, colour = c$navy, size = 2) +
+    geom_smooth(method = "lm", formula = y ~ x, colour = c$gold, fill = c$gold, alpha = 0.2) +
+    scale_x_continuous(breaks = 1:7, labels = c("1\nLeft", 2:6, "7\nRight")) +
+    labs(x = "Political orientation", y = "Trust in science") +
+    theme_uvt(mode)
+}
+
+# 3. Moderation: does science literacy relate to trust differently
+#    depending on political orientation? Simple slopes at ±1 SD
+#    (instead of a median split, which throws away information).
+mod <- lm(trust ~ political * literacy, data = dat)
+pol_sd <- sd(dat$political)
+pol_m  <- mean(dat$political)
+grid <- expand.grid(
+  literacy  = seq(min(dat$literacy), max(dat$literacy), length.out = 50),
+  political = c(pol_m - pol_sd, pol_m + pol_sd)
+)
+grid <- cbind(grid, predict(mod, grid, interval = "confidence"))
+grid$group <- factor(grid$political > pol_m,
+                     labels = c("Left-leaning (−1 SD)", "Right-leaning (+1 SD)"))
+
+plot_interaction <- function(mode) {
+  c <- uvt_cols[[mode]]
+  ggplot() +
+    geom_jitter(data = dat, aes(literacy, trust), width = 0.15, height = 0,
+                colour = c$pts, alpha = 0.6, size = 1.6) +
+    geom_ribbon(data = grid, aes(literacy, ymin = lwr, ymax = upr, fill = group), alpha = 0.2) +
+    geom_line(data = grid, aes(literacy, fit, colour = group), linewidth = 1.1) +
+    scale_colour_manual(values = c(c$navy, c$gold), name = NULL) +
+    scale_fill_manual(values = c(c$navy, c$gold), name = NULL) +
+    scale_x_continuous(breaks = seq(0, 10, 2)) +
+    labs(x = "Science literacy", y = "Trust in science") +
+    theme_uvt(mode)
+}
+```
+
+#### Showing an experimental effect {.unnumbered}
+
+**Figure 1**
+
+*Trust in Science by Message Condition*
+
+```{r}
+#| echo: false
+#| renderings: [light, dark]
+plot_groups("light")
+plot_groups("dark")
+```
+
+*Note.* Points represent individual participants. Boxes show the median and interquartile range. Hypothetical data.
+
+#### Showing an association {.unnumbered}
+
+**Figure 2**
+
+*Association Between Political Orientation and Trust in Science*
+
+```{r}
+#| echo: false
+#| renderings: [light, dark]
+plot_scatter("light")
+plot_scatter("dark")
+```
+
+*Note.* Political orientation was measured from 1 (*left*) to 7 (*right*). The line shows the linear regression fit with its 95% confidence band. Points are jittered horizontally to reduce overlap. Hypothetical data.
+
+#### Showing a moderation effect {.unnumbered}
+
+**Figure 3**
+
+*Association Between Science Literacy and Trust in Science at Different Levels of Political Orientation*
+
+```{r}
+#| echo: false
+#| renderings: [light, dark]
+plot_interaction("light")
+plot_interaction("dark")
+```
+
+*Note.* Lines show model-predicted trust at 1 *SD* below and above the mean of political orientation, with 95% confidence bands. Political orientation was analysed as a continuous variable. Hypothetical data.
+
+#### Bonus: Visualizing experimental procedures {.unnumbered}
+
+**Figure 4**
+
+*Example of an Experimental Trial*
+
+![](images/1_b.svg){fig-align="center"}
+
+*Note.* Participants completed 50 trials with each lasting 5 seconds in total. Each trial was preceded by a 1 second fixation point, and succeeded by a 2 second auditory feedback.
+
+## Interpretation: Don't be cryptic {.unnumbered}
+
+There is a common misconception that you are only allowed to name variables in the results section, not talk about them or their meaning.
+
+While you are **NOT** supposed to talk about whether results support hypotheses, or what this support (or lack thereof) means, you CAN explain the meaning of variables.
+
+::::: {.card .card-gold}
+::: card-header
+How to Talk About Results: An Example
+:::
+
+::: card-body
+Imagine you want to know whether political orientation predicts trust in science. You could test this with a linear regression.
+
+One way to report the result is with statistics-based prose [@Salovey_2000]:
+
+> A linear regression was conducted to test whether political orientation predicted trust in science. Political orientation explained 22% of the variance in trust (*R²* = .22, *F*(1, 198) = 55.44, *p* \< .001), and significantly predicted trust in climate science, β = −.47, *p* \< .001.
+
+This is correct, but it reads like a list of numbers. A more **effective approach** is **content-based prose**, which tells the reader what the result means and uses the statistics as support:
+
+> As shown in Figure 2, participants that placed themselves further to the right on the political spectrum reported lower trust in science (*β* = −.56, *p* \< .001). Each one-point shift to the right on the 7-point scale was associated with a 0.34-point decrease in trust (*b* = −0.34, 95% CI \[−0.43, −0.25\]). Political orientation explained 22% of the variance in trust (*R²* = .88, *F*(1, 98) = 30.95, *p* \< .001).
+:::
+:::::
+
+## References {.unnumbered}

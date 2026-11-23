@@ -226,3 +226,41 @@ body.quarto-dark .quarto-color-scheme-toggle .bi::before {
     margin-top: 0;
   }
 }
+
+// APA-style table
+.apa-table {
+  margin: 1.5rem 0;
+
+  > p { margin-bottom: 0.25rem; }
+
+  table {
+    --bs-table-bg: transparent;
+    --bs-table-striped-bg: transparent;
+    --bs-table-hover-bg: transparent;
+    width: 100%;
+    margin: 0.5rem 0;
+    border-collapse: collapse;
+    border-top: 1px solid currentColor !important;
+    border-bottom: 1px solid currentColor !important;
+  }
+
+  table th,
+  table td {
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    color: inherit !important;
+    font-size: 0.95rem !important;
+    padding: 0.35rem 0.75rem;
+  }
+
+  table thead th {
+    font-weight: 400;
+    border-bottom: 1px solid currentColor !important;
+  }
+
+  table tbody { border-top: 0 !important; }
+
+  // the Note paragraph
+  > p:last-child { font-size: 0.9rem; }
+}
