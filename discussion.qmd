@@ -1,1 +1,111 @@
 # Discussion
+
+If you present your findings in a result section, you **elaborate on them** (or discuss them) in the discussion section.
+
+A discussion serves as the last piece of the puzzle, a part that completes the story. It exists to summarize what you found, how this differs (or not) from your expectations and others' work, and why this matters (and why not).
+
+::::: {.card .card-gold}
+::: card-header
+What do I really need to answer in a discussion?
+:::
+
+::: card-body
+- What have I contributed here?
+
+- How has my study helped to resolve the original problem?
+
+- What conclusions and theoretical implications can I draw from my study?
+
+*from @calfee2000*
+:::
+:::::
+
+## Summarizing your findings {.unnumbered}
+
+Unlike the results section, the discussion usually looks more approaching. It is prose-centered, with minimal (if any) numerical additions, and is relatively easy to understand to those that are not fans of statistics.
+
+However, it still exists as an addition to your **analytical results.** This means that your first step is always to:
+
+:::: {.card .card-gold}
+::: card-body
+remind the reader of **what** your results are and how they **relate** to your *initial hypothesis*
+:::
+::::
+
+You can also remind the reader of your initial goals.
+
+> *This study utilized a and b with the aim of examining x and y.*
+>
+> *Through several experiments we investigated m and n.*
+
+## Connecting to literature {.unnumbered}
+
+In your introduction, you have already laid the foundation to your research. When your reader gets to the discussion - they are likely already rooting for you. However, they can easily stop if your discussion is not in line with the results you reported in the section above.
+
+It is important to discuss your findings honestly, **in relation to previous work or theory**, and with sufficient support (through references).
+
+:::: {.card .card-gold}
+::: card-body
+In the introduction - you **argue** why A and B are related.
+
+In the results - you find A and B are **NOT** related.
+
+In the discussion - **you should not forget your initial argument.** You clearly had a reason (the evidence) to argue for this relation. You should not ignore it in your discussion, but mention it and honestly describe what you found instead.
+:::
+::::
+
+## Explaining implications {.unnumbered}
+
+All research findings imply something. If your finding is not in line with all previous literature, your work may imply that **1)** the literature could be wrong, **2)** the literature might not be applicable in ALL cases, **3)** your research was not precise enough to substantially compare to previous work, etc.
+
+Whatever the implications may be - they **have to be discussed.**
+
+::::: {.card .card-gold}
+::: card-header
+Limitations
+:::
+
+::: card-body
+Your study may be limited in many ways.
+
+For example, it might not have the required sample to be sufficiently powered, or it might not be able to say larger statements like A caused B due to its design, etc.
+
+However, **you should not overdo the discussion of limitations.**
+
+Common mistakes when reporting limitations:
+
+- using "general" limitations when they do not apply
+
+  > Small sample is only a limitation if its leads to low power. If you have calculated (and reported) a power analysis, and your sample has at least as many subjects as calculated your study is **not** limited by its sample. The whole point of the initial power analysis was to argue that the sample is sufficient in the first place.
+
+- mentioning limitations that apply for almost any study (and then not providing arguments)
+
+  > Most psychology studies are limited by the population they study (university students). If your research question could not be answered on this population, then you should have changed it when planning the study. Mentioning it now only reflects poorly on your initial work. However, it is possible that your *sample* was a lot more skewed than expected from a population which means it does not reflect it. For example, if a study aimed to study x in psychology students, but there were no female respondents at all - it might mean that your study introduced some sort of unexpected sample selection - and this should absolutely be mentioned.
+:::
+:::::
+
+::::: {.card .card-gold}
+::: card-header
+Future research
+:::
+
+::: card-body
+You could mention *how* future work can utilize your findings. Meaning, you can **offer suggestions for future research** that would be necessary to properly characterize a phenomenon (if you are unable to do so).
+
+This, however, cannot be baseless. Just because something *can* be done does not mean that doing so would teach us anything important.
+
+If you want to include suggestions of this type, **make sure to provide proper arguments.** Why would this be necessary? How does it complement your research? Why can we expect this research to provide new knowledge that yours could not?
+:::
+:::::
+
+## Conclusion (encore) {.unnumbered}
+
+The conclusion is the last section of your work that someone will read - and it is the part that is likely to stay in their mind afterward. It is important to end it on a high note, and make it memorable.
+
+- You can always provide a short summary of your findings, maybe through a general example. Bonus points if you revisit an example from earlier paragraphs (or the introduction).
+
+- You can highlight how your study contributes to the field.
+
+- You can mention how your study informs future steps...
+
+## References {.unnumbered}

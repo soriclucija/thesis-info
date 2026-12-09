@@ -172,6 +172,149 @@
     ]
   },
   {
+    "objectID": "results.html",
+    "href": "results.html",
+    "title": "5  Results",
+    "section": "",
+    "text": "Organization: Cut to the chase\nIf your lecturer assigns you five papers to read, all with complicated content and over a dozen pages, would you really read all the sections of each paper? If not - which section would you skip first?\nIt is very likely that the unfortunate sacrifice would be the poor results section. The results sections in papers can sometimes be quite boring, often even confusing - and the main ideas will be repeated in the discussion anyway (Salovey, 2000). Even seasoned academics often struggle with reading these sections. But -\nResults section, despite common misconceptions, is still part of the story - and can benefit from similar storytelling skills required in other sections.\nBelow, I will summarize some important aspects of a results section, and introduce some DOs and DON’Ts.\nTry to incorporate the most important parts as soon as possible. In a research paper, this would be the outcome of a hypothesis test.\nFor that reason, it is important to limit descriptive findings and assumption tests. For example, assumptions test usually work better in a methods section. Additionally, descriptives are a sign of proper conduct, but not necessarily informative for your research findings.",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "results.html#organization-cut-to-the-chase",
+    "href": "results.html#organization-cut-to-the-chase",
+    "title": "5  Results",
+    "section": "",
+    "text": "Reporting Descriptive and Correlational Analyses\n\n\nReporting them in tables is usually the cleanest way. These analyses do not directly answer your research question, and as such are necessary for completeness and peer evaluations. There should not be a lot of focus on them.",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "results.html#order-be-consistent",
+    "href": "results.html#order-be-consistent",
+    "title": "5  Results",
+    "section": "Order: Be consistent",
+    "text": "Order: Be consistent\nResults sections are easier to understand if they are consistent with our previous knowledge. Meaning, if you introduce hypotheses and ideas in a specific order, try to keep this order in the results section.\n\n\nConsistent Order of Presentation\n\n\nIf you are researching, for example, the influence of political beliefs on trust in science, you can:\n\nreport findings consistently (e.g., by always mentioning the influence of right-wing belief before the influence of left-wing belief)\nmake sure it is consistent both within the results section and between other sections (i.e., keep the order of variables throughout your work)\n\nIf you also want to see if another variable changes this relationship, you can:\n\nmake sure the new variable is also introduced after the first two variables\nmake sure that the measure of the new variable (e.g., the questionnaire that measures it) is described in the methods section after the first two variables\nreport the results of the analysis AFTER the results of the simpler analysis (i.e., the one with less variables)",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "results.html#justification-justify-your-choices",
+    "href": "results.html#justification-justify-your-choices",
+    "title": "5  Results",
+    "section": "Justification: Justify your choices",
+    "text": "Justification: Justify your choices\nAlthough some statistical choices seem rather straightforward, readers don’t always have the same background knowledge. It is usually helpful to justify your choices in the results section.\nSee this example (Salovey, 2000):\n\nBecause sunscreen use was measured as a dichotomous, categorical variable and we wanted to determine the odds of coupon redemption among participants who read the first brochure as compared to those who read the second brochure, we analyzed the data using logistic regression.\n\nExplanation of statistical choices guides understanding of your results - and it makes it more interesting to read!\n\n\n\ninclude descriptions of the approach early in the section\ncite all nonstandard procedures, and software used for them\njustify the selection of procedures",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "results.html#visualization-use-tables-and-figures",
+    "href": "results.html#visualization-use-tables-and-figures",
+    "title": "5  Results",
+    "section": "Visualization: Use tables and figures",
+    "text": "Visualization: Use tables and figures\nIt can be quite difficult to understand a results section filled with numbers, statistics, p-values, etc. The main result can often be lost in the sea of numbers, abbreviations…\nBest way to “combat” this is to cluster numerical results in a table or a figure. Doing this not only cleans the text, but also simplifies understanding.\n\nTables\nTables are particularly useful to report descriptive statistics, especially if you use many questionnaires or averages. They might not be so useful in situations where dispersion of data, or structure is more relevant, but they are very useful in studies that use self-report questionnaire data.\n\nTable 1\nExample Table\n\n\n\nMeasure\nM\nSD\n\n\n\n\nQuestionnaire 1\n3.12\n1.05\n\n\nQuestionnaire 2\n4.21\n0.84\n\n\n\nNote. N = 250. Hypothetical data for illustration.\n\n\n\nFigures\nBelow you can see examples of graphical figures that can guide reporting of results. Visuals are usually more informative than mere text.\n\nShowing an experimental effect\nFigure 1\nTrust in Science by Message Condition\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNote. Points represent individual participants. Boxes show the median and interquartile range. Hypothetical data.\n\n\nShowing an association\nFigure 2\nAssociation Between Political Orientation and Trust in Science\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNote. Political orientation was measured from 1 (left) to 7 (right). The line shows the linear regression fit with its 95% confidence band. Points are jittered horizontally to reduce overlap. Hypothetical data.\n\n\nShowing a moderation effect\nFigure 3\nAssociation Between Science Literacy and Trust in Science at Different Levels of Political Orientation\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNote. Lines show model-predicted trust at 1 SD below and above the mean of political orientation, with 95% confidence bands. Political orientation was analysed as a continuous variable. Hypothetical data.\n\n\nBonus: Visualizing experimental procedures\nFigure 4\nExample of an Experimental Trial\n\n\n\n\n\nNote. Participants completed 50 trials with each lasting 5 seconds in total. Each trial was preceded by a 1 second fixation point, and succeeded by a 2 second auditory feedback.",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "results.html#interpretation-dont-be-cryptic",
+    "href": "results.html#interpretation-dont-be-cryptic",
+    "title": "5  Results",
+    "section": "Interpretation: Don’t be cryptic",
+    "text": "Interpretation: Don’t be cryptic\nThere is a common misconception that you are only allowed to name variables in the results section, not talk about them or their meaning.\nWhile you are NOT supposed to talk about whether results support hypotheses, or what this support (or lack thereof) means, you CAN explain the meaning of variables.\n\n\nHow to Talk About Results: An Example\n\n\nImagine you want to know whether political orientation predicts trust in science. You could test this with a linear regression.\nOne way to report the result is with statistics-based prose (Salovey, 2000):\n\nA linear regression was conducted to test whether political orientation predicted trust in science. Political orientation explained 22% of the variance in trust (R² = .22, F(1, 198) = 55.44, p &lt; .001), and significantly predicted trust in climate science, β = −.47, p &lt; .001.\n\nThis is correct, but it reads like a list of numbers. A more effective approach is content-based prose, which tells the reader what the result means and uses the statistics as support:\n\nAs shown in Figure 2, participants that placed themselves further to the right on the political spectrum reported lower trust in science (β = −.56, p &lt; .001). Each one-point shift to the right on the 7-point scale was associated with a 0.34-point decrease in trust (b = −0.34, 95% CI [−0.43, −0.25]). Political orientation explained 22% of the variance in trust (R² = .88, F(1, 98) = 30.95, p &lt; .001).",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "results.html#references",
+    "href": "results.html#references",
+    "title": "5  Results",
+    "section": "References",
+    "text": "References\n\n\n\n\nSalovey, P. (2000). Results that get results: Telling a good story. In R. J. E. Sternberg (Ed.), Guide to publishing in psychology journals (pp. 121–132). Cambridge University Press.",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
+    ]
+  },
+  {
+    "objectID": "discussion.html",
+    "href": "discussion.html",
+    "title": "6  Discussion",
+    "section": "",
+    "text": "Summarizing your findings\nIf you present your findings in a result section, you elaborate on them (or discuss them) in the discussion section.\nA discussion serves as the last piece of the puzzle, a part that completes the story. It exists to summarize what you found, how this differs (or not) from your expectations and others’ work, and why this matters (and why not).\nUnlike the results section, the discussion usually looks more approaching. It is prose-centered, with minimal (if any) numerical additions, and is relatively easy to understand to those that are not fans of statistics.\nHowever, it still exists as an addition to your analytical results. This means that your first step is always to:\nYou can also remind the reader of your initial goals.",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "discussion.html#summarizing-your-findings",
+    "href": "discussion.html#summarizing-your-findings",
+    "title": "6  Discussion",
+    "section": "",
+    "text": "remind the reader of what your results are and how they relate to your initial hypothesis\n\n\n\n\nThis study utilized a and b with the aim of examining x and y.\nThrough several experiments we investigated m and n.",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "discussion.html#connecting-to-literature",
+    "href": "discussion.html#connecting-to-literature",
+    "title": "6  Discussion",
+    "section": "Connecting to literature",
+    "text": "Connecting to literature\nIn your introduction, you have already laid the foundation to your research. When your reader gets to the discussion - they are likely already rooting for you. However, they can easily stop if your discussion is not in line with the results you reported in the section above.\nIt is important to discuss your findings honestly, in relation to previous work or theory, and with sufficient support (through references).\n\n\nIn the introduction - you argue why A and B are related.\nIn the results - you find A and B are NOT related.\nIn the discussion - you should not forget your initial argument. You clearly had a reason (the evidence) to argue for this relation. You should not ignore it in your discussion, but mention it and honestly describe what you found instead.",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "discussion.html#explaining-implications",
+    "href": "discussion.html#explaining-implications",
+    "title": "6  Discussion",
+    "section": "Explaining implications",
+    "text": "Explaining implications\nAll research findings imply something. If your finding is not in line with all previous literature, your work may imply that 1) the literature could be wrong, 2) the literature might not be applicable in ALL cases, 3) your research was not precise enough to substantially compare to previous work, etc.\nWhatever the implications may be - they have to be discussed.\n\n\nLimitations\n\n\nYour study may be limited in many ways.\nFor example, it might not have the required sample to be sufficiently powered, or it might not be able to say larger statements like A caused B due to its design, etc.\nHowever, you should not overdo the discussion of limitations.\nCommon mistakes when reporting limitations:\n\nusing “general” limitations when they do not apply\n\nSmall sample is only a limitation if its leads to low power. If you have calculated (and reported) a power analysis, and your sample has at least as many subjects as calculated your study is not limited by its sample. The whole point of the initial power analysis was to argue that the sample is sufficient in the first place.\n\nmentioning limitations that apply for almost any study (and then not providing arguments)\n\nMost psychology studies are limited by the population they study (university students). If your research question could not be answered on this population, then you should have changed it when planning the study. Mentioning it now only reflects poorly on your initial work. However, it is possible that your sample was a lot more skewed than expected from a population which means it does not reflect it. For example, if a study aimed to study x in psychology students, but there were no female respondents at all - it might mean that your study introduced some sort of unexpected sample selection - and this should absolutely be mentioned.\n\n\n\n\n\n\nFuture research\n\n\nYou could mention how future work can utilize your findings. Meaning, you can offer suggestions for future research that would be necessary to properly characterize a phenomenon (if you are unable to do so).\nThis, however, cannot be baseless. Just because something can be done does not mean that doing so would teach us anything important.\nIf you want to include suggestions of this type, make sure to provide proper arguments. Why would this be necessary? How does it complement your research? Why can we expect this research to provide new knowledge that yours could not?",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "discussion.html#conclusion-encore",
+    "href": "discussion.html#conclusion-encore",
+    "title": "6  Discussion",
+    "section": "Conclusion (encore)",
+    "text": "Conclusion (encore)\nThe conclusion is the last section of your work that someone will read - and it is the part that is likely to stay in their mind afterward. It is important to end it on a high note, and make it memorable.\n\nYou can always provide a short summary of your findings, maybe through a general example. Bonus points if you revisit an example from earlier paragraphs (or the introduction).\nYou can highlight how your study contributes to the field.\nYou can mention how your study informs future steps…",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
+    "objectID": "discussion.html#references",
+    "href": "discussion.html#references",
+    "title": "6  Discussion",
+    "section": "References",
+    "text": "References\n\n\n\n\nCalfee, R. (2000). What does it all mean? The discussion (R. J. Sternberg, Ed.; 1st ed., pp. 133–145). Cambridge University Press. https://doi.org/10.1017/CBO9780511807862.010",
+    "crumbs": [
+      "Thesis Process",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Discussion</span>"
+    ]
+  },
+  {
     "objectID": "materials.html",
     "href": "materials.html",
     "title": "Materials",
@@ -284,6 +427,17 @@
     "title": "Meeting 3",
     "section": "",
     "text": "How to find the room?\nThe room is located on the ground floor of the Simon building. If you enter from Professor Verbernelaan, on the right you will see an entrance with a staircase, two elevators and a door. Go through that door and then through the hallway on the right. The room will be the first one on the right.\n\n\nWhat if I cannot attend?\nImmediately following the meeting, a meeting summary and the PDF of the presentation will be shared here. If you cannot attend the meeting, let me know.",
+    "crumbs": [
+      "Group Meetings",
+      "Meeting 3"
+    ]
+  },
+  {
+    "objectID": "meeting3.html#after-the-meeting",
+    "href": "meeting3.html#after-the-meeting",
+    "title": "Meeting 3",
+    "section": "After the meeting",
+    "text": "After the meeting\n\nMeeting slides\nYou can download the slides here.\n\n\nMeeting summary\n\nGave some general feedback about introduction and methods.\nMentioned some specifics for the methods (such as including ethical considerations).\nPresented demographic data about out sample.\nInteractively explained rules about writing results and discussion.\nStudents judged an example of an abstract according to grading criteria.\nFinished with an overview of the upcoming tasks and deadlines.\nOffered an option to receive feedback about the analysis plan.\nAsked students to discuss whether the proposed deadline for results works with their exam schedules.",
     "crumbs": [
       "Group Meetings",
       "Meeting 3"
@@ -407,127 +561,6 @@
     "text": "Special circumstances\n\n  \n    \n      \n        What if I have to hand in my final thesis later?\n      \n    \n    \n      \n        For this, you have to contact the examination board at examinationboardtsb@tilburguniversity.edu. Neither me, nor the thesis coordinator, can allow you to hand your work in late, nor can we push the final deadline. It is up to the examination board to make this call. However, you are free to contact me for advice on this matter.",
     "crumbs": [
       "FAQ"
-    ]
-  },
-  {
-    "objectID": "meeting3.html#after-the-meeting",
-    "href": "meeting3.html#after-the-meeting",
-    "title": "Meeting 3",
-    "section": "After the meeting",
-    "text": "After the meeting\n\nMeeting slides\nYou can download the slides here.\n\n\nMeeting summary\n\nGave some general feedback about introduction and methods.\nMentioned some specifics for the methods (such as including ethical considerations).\nPresented demographic data about out sample.\nInteractively explained rules about writing results and discussion.\nStudents judged an example of an abstract according to grading criteria.\nFinished with an overview of the upcoming tasks and deadlines.\nOffered an option to receive feedback about the analysis plan.\nAsked students to discuss whether the proposed deadline for results works with their exam schedules.",
-    "crumbs": [
-      "Group Meetings",
-      "Meeting 3"
-    ]
-  },
-  {
-    "objectID": "results.html",
-    "href": "results.html",
-    "title": "5  Results",
-    "section": "",
-    "text": "Organization: Cut to the chase\nIf your lecturer assigns you five papers to read, all with complicated content and over a dozen pages, would you really read all the sections of each paper? If not - which section would you skip first?\nIt is very likely that the unfortunate sacrifice would be the poor results section. The results sections in papers can sometimes be quite boring, often even confusing - and the main ideas will be repeated in the discussion anyway (Salovey, 2000). Even seasoned academics often struggle with reading these sections. But -\nResults section, despite common misconceptions, is still part of the story - and can benefit from similar storytelling skills required in other sections.\nBelow, I will summarize some important aspects of a results section, and introduce some DOs and DON’Ts.\nTry to incorporate the most important parts as soon as possible. In a research paper, this would be the outcome of a hypothesis test.\nFor that reason, it is important to limit descriptive findings and assumption tests. For example, assumptions test usually work better in a methods section. Additionally, descriptives are a sign of proper conduct, but not necessarily informative for your research findings.",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
-    ]
-  },
-  {
-    "objectID": "results.html#order",
-    "href": "results.html#order",
-    "title": "5  Results",
-    "section": "Order",
-    "text": "Order\nResults sections are easier to understand if they are consistent with our previous knowledge. Meaning, if you introduce hypotheses and ideas in a specific order, try to keep this order in the results section.\n\n\nConsistent Order of Presentation\n\n\nIf you are researching, for example, the influence of political beliefs on trust in science, you can:\n\nreport findings consistently (e.g., by always mentioning the influence of right-wing belief before the influence of left-wing belief)\nmake sure it is consistent both within the results section and between other sections (i.e., keep the order of variables throughout your work)\n\nIf you also want to see if another variable changes this relationship, you can:\n\nmake sure the new variable is also introduced after the first two variables\nmake sure that the measure of the new variable (e.g., the questionnaire that measures it) is described in the methods section after the first two variables\nreport the results of the analysis AFTER the results of the simpler analysis (i.e., the one with less variables)",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
-    ]
-  },
-  {
-    "objectID": "results.html#justification-justify-your-choices",
-    "href": "results.html#justification-justify-your-choices",
-    "title": "5  Results",
-    "section": "Justification: Justify your choices",
-    "text": "Justification: Justify your choices\nAlthough some statistical choices seem rather straightforward, readers don’t always have the same background knowledge. It is usually helpful to justify your choices in the results section.\nSee this example (Salovey, 2000):\n\nBecause sunscreen use was measured as a dichotomous, categorical variable and we wanted to determine the odds of coupon redemption among participants who read the first brochure as compared to those who read the second brochure, we analyzed the data using logistic regression.\n\nExplanation of statistical choices guides understanding of your results - and it makes it more interesting to read!\n\n\n\ninclude descriptions of the approach early in the section\ncite all nonstandard procedures, and software used for them\njustify the selection of procedures",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
-    ]
-  },
-  {
-    "objectID": "results.html#visualization-use-tables-and-figures",
-    "href": "results.html#visualization-use-tables-and-figures",
-    "title": "5  Results",
-    "section": "Visualization: Use tables and figures",
-    "text": "Visualization: Use tables and figures\nIt can be quite difficult to understand a results section filled with numbers, statistics, p-values, etc. The main result can often be lost in the sea of numbers, abbreviations…\nBest way to “combat” this is to cluster numerical results in a table or a figure. Doing this not only cleans the text, but also simplifies understanding.\n\nTables\nTables are particularly useful to report descriptive statistics, especially if you use many questionnaires or averages. They might not be so useful in situations where dispersion of data, or structure is more relevant, but they are very useful in studies that use self-report questionnaire data.\n\nTable 1\nExample Table\n\n\n\nMeasure\nM\nSD\n\n\n\n\nQuestionnaire 1\n3.12\n1.05\n\n\nQuestionnaire 2\n4.21\n0.84\n\n\n\nNote. N = 250. Hypothetical data for illustration.\n\n\n\nFigures\nBelow you can see examples of graphical figures that can guide reporting of results. Visuals are usually more informative than mere text.\n\nShowing an experimental effect\nFigure 1\nTrust in Science by Message Condition\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNote. Points represent individual participants. Boxes show the median and interquartile range. Hypothetical data.\n\n\nShowing an association\nFigure 2\nAssociation Between Political Orientation and Trust in Science\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNote. Political orientation was measured from 1 (left) to 7 (right). The line shows the linear regression fit with its 95% confidence band. Points are jittered horizontally to reduce overlap. Hypothetical data.\n\n\nShowing a moderation effect\nFigure 3\nAssociation Between Science Literacy and Trust in Science at Different Levels of Political Orientation\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nNote. Lines show model-predicted trust at 1 SD below and above the mean of political orientation, with 95% confidence bands. Political orientation was analysed as a continuous variable. Hypothetical data.\n\n\nBonus: Visualizing experimental procedures\nFigure 4\nExample of an Experimental Trial\n\n\n\n\n\nNote. Participants completed 50 trials with each lasting 5 seconds in total. Each trial was preceded by a 1 second fixation point, and succeeded by a 2 second auditory feedback.",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
-    ]
-  },
-  {
-    "objectID": "results.html#interpretation",
-    "href": "results.html#interpretation",
-    "title": "5  Results",
-    "section": "Interpretation",
-    "text": "Interpretation\nThere is a common misconception that you are only allowed to talk about variables in the results section, not their meaning.\nWhile you are NOT supposed to talk about whether results support hypotheses, or what this support (or lack thereof) means, you CAN explain the meaning of variables.\n\n\nHow to Talk About Results: An Example\n\n\nImagine you want to know whether political orientation predicts trust in science. You could test this with a linear regression.\nOne way to report the result is with statistics-based prose (Salovey, 2000):\n\nA linear regression was conducted to test whether political orientation predicted trust in science. Political orientation explained 22% of the variance in trust (R² = .22, F(1, 198) = 55.44, p &lt; .001), and significantly predicted trust in climate science, β = −.47, p &lt; .001.\n\nThis is correct, but it reads like a list of numbers. A more effective approach is content-based prose, which tells the reader what the result means and uses the statistics as support:\n\nAs shown in Figure 2, participants that placed themselves further to the right on the political spectrum reported lower trust in science (β = −.56, p &lt; .001). Each one-point shift to the right on the 7-point scale was associated with a 0.34-point decrease in trust (b = −0.34, 95% CI [−0.43, −0.25]). Political orientation explained 22% of the variance in trust (R² = .88, F(1, 98) = 30.95, p &lt; .001).\n\n\n\n\n\n\n\nSalovey, P. (2000). Results that get results: Telling a good story. In R. J. E. Sternberg (Ed.), Guide to publishing in psychology journals (pp. 121–132). Cambridge University Press.",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
-    ]
-  },
-  {
-    "objectID": "results.html#organization",
-    "href": "results.html#organization",
-    "title": "5  Results",
-    "section": "",
-    "text": "Reporting Descriptive and Correlational Analyses\n\n\nReporting them in tables is usually the cleanest way. These analyses do not directly answer your research question, and as such are necessary for completeness and peer evaluations. There should not be a lot of focus on them.",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
-    ]
-  },
-  {
-    "objectID": "results.html#organization-cut-to-the-chase",
-    "href": "results.html#organization-cut-to-the-chase",
-    "title": "5  Results",
-    "section": "",
-    "text": "Reporting Descriptive and Correlational Analyses\n\n\nReporting them in tables is usually the cleanest way. These analyses do not directly answer your research question, and as such are necessary for completeness and peer evaluations. There should not be a lot of focus on them.",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
-    ]
-  },
-  {
-    "objectID": "results.html#order-be-consistent",
-    "href": "results.html#order-be-consistent",
-    "title": "5  Results",
-    "section": "Order: Be consistent",
-    "text": "Order: Be consistent\nResults sections are easier to understand if they are consistent with our previous knowledge. Meaning, if you introduce hypotheses and ideas in a specific order, try to keep this order in the results section.\n\n\nConsistent Order of Presentation\n\n\nIf you are researching, for example, the influence of political beliefs on trust in science, you can:\n\nreport findings consistently (e.g., by always mentioning the influence of right-wing belief before the influence of left-wing belief)\nmake sure it is consistent both within the results section and between other sections (i.e., keep the order of variables throughout your work)\n\nIf you also want to see if another variable changes this relationship, you can:\n\nmake sure the new variable is also introduced after the first two variables\nmake sure that the measure of the new variable (e.g., the questionnaire that measures it) is described in the methods section after the first two variables\nreport the results of the analysis AFTER the results of the simpler analysis (i.e., the one with less variables)",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
-    ]
-  },
-  {
-    "objectID": "results.html#interpretation-dont-be-cryptic",
-    "href": "results.html#interpretation-dont-be-cryptic",
-    "title": "5  Results",
-    "section": "Interpretation: Don’t be cryptic",
-    "text": "Interpretation: Don’t be cryptic\nThere is a common misconception that you are only allowed to name variables in the results section, not talk about them or their meaning.\nWhile you are NOT supposed to talk about whether results support hypotheses, or what this support (or lack thereof) means, you CAN explain the meaning of variables.\n\n\nHow to Talk About Results: An Example\n\n\nImagine you want to know whether political orientation predicts trust in science. You could test this with a linear regression.\nOne way to report the result is with statistics-based prose (Salovey, 2000):\n\nA linear regression was conducted to test whether political orientation predicted trust in science. Political orientation explained 22% of the variance in trust (R² = .22, F(1, 198) = 55.44, p &lt; .001), and significantly predicted trust in climate science, β = −.47, p &lt; .001.\n\nThis is correct, but it reads like a list of numbers. A more effective approach is content-based prose, which tells the reader what the result means and uses the statistics as support:\n\nAs shown in Figure 2, participants that placed themselves further to the right on the political spectrum reported lower trust in science (β = −.56, p &lt; .001). Each one-point shift to the right on the 7-point scale was associated with a 0.34-point decrease in trust (b = −0.34, 95% CI [−0.43, −0.25]). Political orientation explained 22% of the variance in trust (R² = .88, F(1, 98) = 30.95, p &lt; .001).",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
-    ]
-  },
-  {
-    "objectID": "results.html#references",
-    "href": "results.html#references",
-    "title": "5  Results",
-    "section": "References",
-    "text": "References\n\n\n\n\nSalovey, P. (2000). Results that get results: Telling a good story. In R. J. E. Sternberg (Ed.), Guide to publishing in psychology journals (pp. 121–132). Cambridge University Press.",
-    "crumbs": [
-      "Thesis Process",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Results</span>"
     ]
   }
 ]

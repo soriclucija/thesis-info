@@ -15,7 +15,7 @@ book:
         - introduction.qmd
         - methods.qmd
         - results.qmd
-        #- discussion.qmd
+        - discussion.qmd
         #- abstract.qmd
     - materials.qmd
     - part: "Group Meetings"
@@ -27,7 +27,7 @@ book:
     - guidelines.qmd
     - contact.qmd
     - faq.qmd
-  page-footer: "by Lucija Sorić &copy; Tilburg University<br>last updated 26/11/23"
+  page-footer: "by Lucija Sorić &copy; Tilburg University<br>last updated 26/12/10"
 
 bibliography: references.bib
 csl: apa.csl
