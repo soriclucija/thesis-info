@@ -1,1 +1,147 @@
 # Abstract
+
+Although an entire manuscript (a thesis, a paper) is important to communicate scientific knowledge - most people that come across it will never read it. Instead, they will read a *short summary* to determine whether your manuscript fits the topic they are researching. This summary can be found at the very beginning of your work, and is independently indexed in databases such as PsycINFO and Web of Science regardless of the availability of the manuscript. It is (as you know) referred to as the **abstract**.
+
+## Structure {.unnumbered}
+
+As you have probably seen in scientific literature, abstracts can be organized in MANY ways. There is no one way to write an abstract. Instead, each **journal** or **organization** (such as the APA) sets their own rules for how they want the abstract to be. For the bachelor's thesis at TiU, the APA structure is followed.
+
+::::: {.card .card-gold}
+::: card-header
+APA Abstract Structure
+:::
+
+::: card-body
+- section labeled "**Abstract**", should be centered and **bold**
+- text is not idented and is written as *single* paragraph
+- double spaced (like the manuscript)
+- is between 150 and 250 words
+
+from @apa2020
+:::
+:::::
+
+Some other journals and organizations, however, allow for a structured abstract, which is organized into sections with sub-headings, similar to the structure of a paper.
+
+## Content {.unnumbered}
+While structural differences exist, the content of an abstract is generally the same. It should state the objectives of the study, and uses data to support conclusions. The abstract should be understood on its own, in order to aid the reader in deciding whether to read the entire manuscript. It should be written in a way that is accessible to a broad audience.
+
+::::: {.card .card-gold}
+::: card-header
+Abstract Content: What to include?
+:::
+
+::: card-body
+- important parts of the literature review (this can also include a more general statement akin to a "hook" in the introduction to get the reader interested in your topic)
+- research questions and hypotheses
+- necessary information about the methods (e.g., sample and sample size, design, measures)
+- summary of main findings including an answer to the previously stated **research questions** 
+- limited discussion of implications (e.g., applications of results, why this is important, future directions for research)
+
+from @apa2020
+:::
+:::::
+
+## Keywords {.unnumbered}
+At the end of an abstract, it is common to include a list of keywords. These are words that are relevant to your research and will help others find your work in databases. The APA recommends including 3-5 keywords.
+
+::::: {.card .card-gold}
+::: card-header
+Keyword Content: How to choose them?
+:::
+
+::: card-body
+Choose keywords that describe important elements of your paper:
+
+- **research topic**: this is the most common one
+- **population**: the group of people you are studying if it is relevant to your research
+- **methods**: key aspects of your research approach but only if this is an important part of your study
+- **applications**: if your research has important applications, you can include this as a keyword
+
+from @apa2020
+:::
+:::::
+
+The keywords also need to be formatted in a specific way, and this can differ depending on the journal or organization. For the bachelor's thesis at TiU, the APA formatting is followed.
+
+::::: {.card .card-gold}
+::: card-header
+Keyword Structure: How to format them?
+:::
+
+::: card-body
+- one line below the abstract
+- label them: "*Keywords:*" - it should be indented and italicized
+- write them on the same line as the label, and separate them by a comma and a space
+- lowercased, not capitalized, unless it is a proper noun (e.g., a name of a country, a person, etc.)
+- listed in any order (not alphabetical order)
+- do not end with a period
+- double spaced if they spill over to a second line
+
+from @apa2020
+:::
+:::::
+
+## Example {.unnumbered}
+
+Below is an example of an abstract and keywords in APA format. The sentences are placeholders: each one describes what that part of your abstract should do, so you can swap them for your own content.
+
+::::: {.card .card-gold}
+::: card-header
+Example: APA Abstract
+:::
+
+::: card-body
+::: {style="text-align: center;"}
+**Abstract**
+:::
+
+::: {style="text-indent: 0; line-height: 2;"}
+[This first sentence introduces the broad topic of the study and explains why it matters, acting as a hook for the reader.]{.abs-sent data-group="1"} [The next sentence summarizes the key finding or gap in previous literature that motivates the current study.]{.abs-sent data-group="1"} [Building on this, the present study examined how an example predictor relates to an example outcome.]{.abs-sent data-group="2"} [Based on prior work, it was hypothesized that higher levels of the predictor would be associated with higher levels of the outcome.]{.abs-sent data-group="2"} [To test this, a sample of *N* = 000 participants from an example population (e.g., undergraduate students) took part in an example design, such as an online survey or an experimental task.]{.abs-sent data-group="3"} [The predictor was measured with an example questionnaire, and the outcome was measured with an example behavioral task.]{.abs-sent data-group="3"} [Results showed that the predictor was significantly associated with the outcome, supporting the hypothesis and answering the research question.]{.abs-sent data-group="4"} [An additional sentence can report a secondary finding, such as an unexpected or non-significant result.]{.abs-sent data-group="4"} [These findings suggest that the predictor plays a role in the outcome, which may be relevant for example applications in practice.]{.abs-sent data-group="5"} [Finally, this sentence briefly notes a limitation or a direction for future research that follows from the results.]{.abs-sent data-group="5"}
+:::
+
+::: {style="text-indent: 2em; line-height: 2;"}
+*Keywords:* example research topic, example population, example method, example application
+:::
+:::
+:::::
+
+::: abs-hint
+Click a number tag to highlight those sentences in the example abstract above. Click it again to remove the highlight.
+:::
+
+```{=html}
+<table class="abstract-map" data-quarto-disable-processing="true">
+<thead>
+<tr><th>Sentences</th><th>What they cover</th></tr>
+</thead>
+<tbody>
+<tr><td><button type="button" class="abs-tag" data-group="1">1–2</button></td><td><strong>Hook &amp; literature</strong><br><span class="abs-desc">why the topic matters and what previous work found</span></td></tr>
+<tr><td><button type="button" class="abs-tag" data-group="2">3–4</button></td><td><strong>Research question &amp; hypothesis</strong><br><span class="abs-desc">what the study asks and what was expected</span></td></tr>
+<tr><td><button type="button" class="abs-tag" data-group="3">5–6</button></td><td><strong>Methods</strong><br><span class="abs-desc">sample, sample size, design, and measures</span></td></tr>
+<tr><td><button type="button" class="abs-tag" data-group="4">7–8</button></td><td><strong>Main findings</strong><br><span class="abs-desc">the key results, answering the research question</span></td></tr>
+<tr><td><button type="button" class="abs-tag" data-group="5">9–10</button></td><td><strong>Implications</strong><br><span class="abs-desc">applications, limitations, and future directions</span></td></tr>
+</tbody>
+</table>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var tags = document.querySelectorAll(".abs-tag");
+  var sents = document.querySelectorAll(".abs-sent");
+  tags.forEach(function (tag) {
+    tag.addEventListener("click", function () {
+      var g = tag.dataset.group;
+      var wasActive = tag.classList.contains("is-active");
+      tags.forEach(function (t) { t.classList.remove("is-active"); });
+      sents.forEach(function (s) { s.classList.remove("is-active"); });
+      if (!wasActive) {
+        tag.classList.add("is-active");
+        sents.forEach(function (s) {
+          if (s.dataset.group === g) s.classList.add("is-active");
+        });
+      }
+    });
+  });
+});
+</script>
+```
+## References {.unnumbered}

@@ -60,6 +60,40 @@
       </div>
     </div>
   </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="contentHeading2">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#contentCollapse2" aria-expanded="false" aria-controls="contentCollapse2">
+        How do I improve my thesis if I do not understand the feedback or how to implement it?
+      </button>
+    </h2>
+    <div id="contentCollapse2" class="accordion-collapse collapse" aria-labelledby="contentHeading2" data-bs-parent="#accordionContent">
+      <div class="accordion-body">
+        There are several things you can do, depending on where the issue stems from.
+        <ol>
+          <li>
+            <b>I understand most of the feedback, but a few points are confusing.</b><br>
+            Then booking an <a href="https://soriclucija.github.io/thesis-info/individual.html#link">individual meeting</a> is probably the best option! These meetings exist precisely to discuss issues like this. Book a meeting, explain in the booking what is unclear, and I will prepare materials to clarify it.
+          </li>
+          <li>
+            <b>I do not understand the feedback because the way it is phrased is confusing.</b><br>
+            Let me know immediately. It is very possible that the way I give feedback is not aligned with the way you like to receive it. If that is the case, I can adapt my approach to your needs, but you should be able to communicate what those needs are. I am very happy to find a way that works for you!
+          </li>
+          <li>
+            <b>I understand the feedback, but I do not know how to implement some parts of it.</b><br>
+            Then booking an <a href="https://soriclucija.github.io/thesis-info/individual.html#link">individual meeting</a> might be wise. We can discuss your current knowledge and the steps you have taken (or plan to take), and I can help you figure it out.
+          </li>
+          <li>
+            <b>I am not sure if I understand the feedback, and I do not know how to implement it.</b><br>
+            You might have a gap in knowledge. Some gaps (such as understanding the literature) can easily be solved by reading more literature. For other gaps, however, you might benefit from more structured support. The university offers several options for students who are working on their thesis and struggling with the process:
+            <ul>
+              <li><a href="https://www.tilburguniversity.edu/students/studying/scriptorium/writing" target="_blank">Scriptorium</a>: a university center that supports students with academic writing. They can help you improve the structure and style of your text, and answer general academic writing questions. They cannot help with content-related questions (e.g., what literature to add to make an argument stronger).</li>
+              <li><a href="https://www.tilburguniversity.edu/students/studying/lectures/spsshelpdesk" target="_blank">SPSS Helpdesk</a>: they can help you with statistics-related questions. Before contacting them, you should have already attempted to analyze your data and reached a point where your supervisor's guidance did not resolve the issue. In a short session, they can help you figure out how to run the analyses you propose.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </div>
 </div>
 ```
 
